@@ -4,6 +4,16 @@
 .idea/
 .vscode/
 temp/
+!/temp/
+/temp/*
+!/temp/cosmos-policy-bakeoff/
+/temp/cosmos-policy-bakeoff/*
+!/temp/cosmos-policy-bakeoff/Cargo.toml
+!/temp/cosmos-policy-bakeoff/Cargo.lock
+!/temp/cosmos-policy-bakeoff/RUST.md
+!/temp/cosmos-policy-bakeoff/src/
+!/temp/cosmos-policy-bakeoff/src/bin/
+!/temp/cosmos-policy-bakeoff/tests/
 .fsharness-data/
 .fsharness-cosmos3/
 r/
